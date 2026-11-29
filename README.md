@@ -18,6 +18,8 @@ Topbar icons for [Vide](https://github.com/centau/vide), drawn like Roblox's own
 VideTopbar = "kaan650/vide-topbar@0.2.0"
 ```
 
+For roblox-ts, `npm install @rbxts/vide-topbar`. See [roblox-ts](#roblox-ts) below.
+
 ## Usage
 
 ```luau
@@ -90,6 +92,30 @@ end)
 - Shift doesn't work as a shortcut modifier in games with shift lock, since Roblox takes it first. Use Ctrl or Alt.
 
 Every prop is documented in `src/types.luau`, and shows in your editor's autocomplete.
+
+## roblox-ts
+
+The API is the same, with full types:
+
+```ts
+import { root, source } from "@rbxts/vide";
+import * as VideTopbar from "@rbxts/vide-topbar";
+
+VideTopbar.mount();
+
+const shopOpen = source(false);
+
+root(() => {
+	VideTopbar.Icon({ order: 1, icon: "shopping-cart", label: "Shop", shortcut: Enum.KeyCode.B, selected: shopOpen });
+	VideTopbar.Group({ order: 2 }, () => {
+		VideTopbar.Icon({ order: 1, icon: "heart", tooltip: "Like" });
+		VideTopbar.Divider({ order: 2 });
+		VideTopbar.Icon({ order: 3, icon: "bell", tooltip: "Inbox", badge: true });
+	});
+});
+```
+
+The types are in `src/index.d.ts`; a change to `src/types.luau` or `mount`'s options goes there too.
 
 ## Stories
 
