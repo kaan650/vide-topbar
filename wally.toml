@@ -1,6 +1,6 @@
 [package]
 name = "kaan650/vide-topbar"
-version = "0.2.0"
+version = "0.2.1"
 description = "Topbar icons for Vide, drawn with Foundation"
 license = "MIT"
 authors = ["kaan650"]
@@ -12,7 +12,7 @@ include = ["src", "src/**", "default.project.json", "wally.toml", "README.md", "
 
 [dependencies]
 Vide = "centau/vide@0.4.1"
-VideFoundation = "kaan650/vide-foundation@0.2.1"
+VideFoundation = "kaan650/vide-foundation@0.3.0"
 VideRipple = "littensy/vide-ripple@0.10.2"
 
 [dev-dependencies]
